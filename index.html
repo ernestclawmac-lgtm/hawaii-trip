@@ -61,10 +61,12 @@
 
   .routelabel{font-size:13px;color:#888;margin:4px 0 7px;font-weight:600}
   .spots{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin:2px 0 4px}
-  .spots a{display:inline-flex;align-items:center;gap:5px;text-decoration:none;font-size:14px;font-weight:600;
+  .spots a{display:inline-flex;align-items:baseline;gap:4px;text-decoration:none;font-size:14px;font-weight:600;
     color:var(--ocean);background:#E9F2F7;border:1px solid #cfe3ee;padding:7px 12px;border-radius:20px;transition:.15s}
   .spots a:hover{background:var(--ocean);color:#fff;border-color:var(--ocean)}
   .spots a .n{font-weight:800;color:var(--coral)} .spots a:hover .n{color:#fff}
+  .spots a .en{font-weight:600;font-size:11.5px;color:#6f96ab}
+  .spots a:hover .en{color:#dCE8F0}
   .spots .arr{color:#b9b9b9;font-weight:800;font-size:13px}
 
   .map{height:240px;border-radius:12px;margin-top:12px;overflow:hidden;border:1px solid #e3e3e3;z-index:0}
@@ -91,7 +93,7 @@
 
   <div class="intro">
     <span class="ship">Pride of America</span>（Norwegian）是夏威夷<b>唯一</b>常年岛间环游、檀香山往返的邮轮，<b>每周六出发</b>，7 晚停 4 岛：Maui（2 天）· Hilo · Kona · Kauai（2 天）。
-    天天靠港、没有海上日。下面每个岛一张卡：<b>玩什么 · 要不要租车 · 吃什么 · 当天大概多少钱</b>。
+    天天靠港、没有海上日。每个地点都配了<b>中文 + English</b> 对照，方便对照路牌和地图。
   </div>
 
   <!-- CABIN PRICE -->
@@ -110,31 +112,31 @@
   <div class="card">
     <h3>🚗 哪几天该租车？（关键）</h3>
     <div class="strat">
-      <span class="pill go">租车</span><b>Maui（2 天）</b>：景点分散、过夜，第一天自驾 Road to Hana、第二天 Haleakala 火山/海滩。港口走 10–15min 到 Enterprise，过夜免费停。<br>
-      <span class="pill go">租车</span><b>Kauai（2 天）</b>：Waimea 大峡谷、北岸都要开车，过夜，最值得租。<br>
-      <span class="pill go">看情况</span><b>Hilo</b>：想自由去火山国家公园就租车（45min）；不想开就跟岛上团。<br>
+      <span class="pill go">租车</span><b>Maui（2 天）</b>：景点分散、过夜，第一天自驾 Road to Hana、第二天 Haleakalā 火山/海滩。港口走 10–15min 到 Enterprise，过夜免费停。<br>
+      <span class="pill go">租车</span><b>Kauai（2 天）</b>：Waimea Canyon 大峡谷、北岸都要开车，过夜，最值得租。<br>
+      <span class="pill go">看情况</span><b>Hilo</b>：想自由去火山国家公园（Volcanoes NP）就租车（45min）；不想开就跟岛上团。<br>
       <span class="pill no">可不租</span><b>Kona</b>：tender 小艇上岸、当天时间短，镇上 Kailua-Kona 步行逛 + 半天浮潜/咖啡团即可。<br>
-      <span class="pill no">前后自由</span><b>Oahu</b>：登/下船前后玩，威基基一带步行/Uber，珍珠港、北岸可租车或跟团。<br>
+      <span class="pill no">前后自由</span><b>Oahu</b>：登/下船前后玩，威基基（Waikiki）一带步行/Uber，珍珠港、北岸可租车或跟团。<br>
       <span style="color:#888;font-size:12.5px">💡 怕误船：Road to Hana 这种长线可订 NCL 官方岸上团（贵些但「保船」——团迟到误船船方负责送你到下一港）。</span>
     </div>
   </div>
 
   <!-- DAY 1 OAHU -->
   <div class="day">
-    <div class="day-head oahu"><span class="num">DAY 1</span><span class="t">🌺 檀香山 · 登船</span><span class="time">Oahu · 傍晚启航</span></div>
+    <div class="day-head oahu"><span class="num">DAY 1</span><span class="t">🌺 檀香山 Honolulu · 登船</span><span class="time">Oahu · 傍晚启航</span></div>
     <div class="day-body">
       <div class="move">🚗 <b>交通</b>：建议<b>提前 1–2 天</b>飞到玩 Oahu。威基基一带步行/Uber；珍珠港、北岸可租车或跟团。机场→威基基 Uber 约 $30。</div>
-      <p>上午机动玩 Oahu，下午到港口登船（檀香山港），傍晚启航驶向 Maui。</p>
+      <p>上午机动玩 Oahu，下午到港口登船（檀香山港 Honolulu Harbor），傍晚启航驶向 Maui。</p>
       <div class="routelabel">Oahu 必去（可分到登船前/下船后）</div>
       <div class="spots">
-        <a href="https://www.google.com/search?tbm=isch&q=Waikiki+Beach" target="_blank" rel="noopener"><span class="n">①</span>威基基海滩</a><span class="arr">·</span>
-        <a href="https://www.google.com/search?tbm=isch&q=Pearl+Harbor+Hawaii" target="_blank" rel="noopener"><span class="n">②</span>珍珠港</a><span class="arr">·</span>
-        <a href="https://www.google.com/search?tbm=isch&q=Diamond+Head+Hawaii" target="_blank" rel="noopener"><span class="n">③</span>钻石头山</a><span class="arr">·</span>
-        <a href="https://www.google.com/search?tbm=isch&q=North+Shore+Oahu" target="_blank" rel="noopener"><span class="n">④</span>北岸</a>
+        <a href="https://www.google.com/search?tbm=isch&q=Waikiki+Beach" target="_blank" rel="noopener"><span class="n">①</span>威基基海滩 <span class="en">Waikiki Beach</span></a><span class="arr">·</span>
+        <a href="https://www.google.com/search?tbm=isch&q=Pearl+Harbor+Hawaii" target="_blank" rel="noopener"><span class="n">②</span>珍珠港 <span class="en">Pearl Harbor</span></a><span class="arr">·</span>
+        <a href="https://www.google.com/search?tbm=isch&q=Diamond+Head+Hawaii" target="_blank" rel="noopener"><span class="n">③</span>钻石头山 <span class="en">Diamond Head</span></a><span class="arr">·</span>
+        <a href="https://www.google.com/search?tbm=isch&q=North+Shore+Oahu" target="_blank" rel="noopener"><span class="n">④</span>北岸 <span class="en">North Shore</span></a>
       </div>
-      <div class="eat">🍽 <b>吃</b>：Rainbow Drive-In 的 loco moco、Matsumoto 刨冰（北岸）、Leonard's 葡式甜甜圈 malasada、街边 garlic shrimp 虾饭。</div>
+      <div class="eat">🍽 <b>吃</b>：Rainbow Drive-In 的 loco moco、Matsumoto 刨冰（北岸 North Shore）、Leonard's 葡式甜甜圈 malasada、街边 garlic shrimp 虾饭。</div>
       <div class="map" id="m1"></div>
-      <div class="maphint">⚓=港口 · ①②③④=Oahu 景点 · © OpenStreetMap</div>
+      <div class="maphint">⚓=港口 Port · ①②③④=Oahu 景点 · © OpenStreetMap</div>
       <span class="daycost">当天预算（2 人）≈ $300–400（含 1 晚酒店）</span>
     </div>
   </div>
@@ -147,51 +149,51 @@
       <p>世界级海岸公路，沿途几十个瀑布与观景点，走走停停最自在。</p>
       <div class="routelabel">今日路线（按顺序）</div>
       <div class="spots">
-        <a href="https://www.google.com/search?tbm=isch&q=Twin+Falls+Maui" target="_blank" rel="noopener"><span class="n">①</span>Twin Falls</a><span class="arr">→</span>
-        <a href="https://www.google.com/search?tbm=isch&q=Wailua+Falls+Maui" target="_blank" rel="noopener"><span class="n">②</span>Wailua 瀑布</a><span class="arr">→</span>
-        <a href="https://www.google.com/search?tbm=isch&q=Hana+Maui+black+sand+beach" target="_blank" rel="noopener"><span class="n">③</span>Hana 黑沙滩</a>
+        <a href="https://www.google.com/search?tbm=isch&q=Twin+Falls+Maui" target="_blank" rel="noopener"><span class="n">①</span>双子瀑布 <span class="en">Twin Falls</span></a><span class="arr">→</span>
+        <a href="https://www.google.com/search?tbm=isch&q=Wailua+Falls+Maui" target="_blank" rel="noopener"><span class="n">②</span>瓦伊卢瀑布 <span class="en">Wailua Falls</span></a><span class="arr">→</span>
+        <a href="https://www.google.com/search?tbm=isch&q=Hana+Maui+black+sand+beach" target="_blank" rel="noopener"><span class="n">③</span>哈纳黑沙滩 <span class="en">Hana · Black Sand Beach</span></a>
       </div>
       <div class="eat">🍽 <b>吃</b>：Kahului 的 Ululani's 刨冰（全岛最佳）、Da Kitchen plate lunch、沿途 Hana 路上的香蕉面包小摊。</div>
       <div class="map" id="m2"></div>
-      <div class="maphint">⚓=Kahului 港 · ①②③=Road to Hana 沿线 · © OpenStreetMap</div>
+      <div class="maphint">⚓=Kahului 港 Harbor · ①②③=Road to Hana 沿线 · © OpenStreetMap</div>
       <span class="daycost">当天预算（2 人）≈ $180（租车+油+吃）</span>
     </div>
   </div>
 
   <!-- DAY 3 MAUI -->
   <div class="day">
-    <div class="day-head maui"><span class="num">DAY 3</span><span class="t">🌋 Maui · 哈雷阿卡拉</span><span class="time">傍晚 18:00 离港</span></div>
+    <div class="day-head maui"><span class="num">DAY 3</span><span class="t">🌋 Maui · 哈雷阿卡拉 Haleakalā</span><span class="time">傍晚 18:00 离港</span></div>
     <div class="day-body">
-      <div class="move">🚗 <b>续用租车</b>：上午上 <b>Haleakala 火山</b>（国家公园门票 $30/车，3000m 高、看云海日出需早起），或去 Iao 山谷；下午 Kihei/Wailea 海滩泡海。傍晚还车回船。</div>
+      <div class="move">🚗 <b>续用租车</b>：上午上 <b>Haleakalā 火山</b>（国家公园门票 $30/车，3000m 高、看云海日出需早起），或去 ʻĪao 山谷；下午 Kihei/Wailea 海滩泡海。傍晚还车回船。</div>
       <p>火山之巅 + 海滩躺平，一动一静收尾 Maui。</p>
       <div class="routelabel">今日路线（按顺序）</div>
       <div class="spots">
-        <a href="https://www.google.com/search?tbm=isch&q=Haleakala+summit+sunrise" target="_blank" rel="noopener"><span class="n">①</span>Haleakala 火山</a><span class="arr">→</span>
-        <a href="https://www.google.com/search?tbm=isch&q=Iao+Valley+Maui" target="_blank" rel="noopener"><span class="n">②</span>Iao 山谷</a><span class="arr">→</span>
-        <a href="https://www.google.com/search?tbm=isch&q=Wailea+Beach+Maui" target="_blank" rel="noopener"><span class="n">③</span>Wailea 海滩</a>
+        <a href="https://www.google.com/search?tbm=isch&q=Haleakala+summit+sunrise" target="_blank" rel="noopener"><span class="n">①</span>哈雷阿卡拉火山 <span class="en">Haleakalā</span></a><span class="arr">→</span>
+        <a href="https://www.google.com/search?tbm=isch&q=Iao+Valley+Maui" target="_blank" rel="noopener"><span class="n">②</span>伊亚奥山谷 <span class="en">ʻĪao Valley</span></a><span class="arr">→</span>
+        <a href="https://www.google.com/search?tbm=isch&q=Wailea+Beach+Maui" target="_blank" rel="noopener"><span class="n">③</span>瓦雷亚海滩 <span class="en">Wailea Beach</span></a>
       </div>
-      <div class="eat">🍽 <b>吃</b>：Tin Roof（名厨快餐）、Kihei 一带海鲜 plate、Maui 黄金菠萝。</div>
+      <div class="eat">🍽 <b>吃</b>：Tin Roof（名厨快餐）、Kihei 一带海鲜 plate、Maui 黄金菠萝 Maui Gold Pineapple。</div>
       <div class="map" id="m3"></div>
-      <div class="maphint">⚓=Kahului 港 · ①②③=按顺序 · © OpenStreetMap</div>
+      <div class="maphint">⚓=Kahului 港 Harbor · ①②③=按顺序 · © OpenStreetMap</div>
       <span class="daycost">当天预算（2 人）≈ $170（租车+门票+吃）</span>
     </div>
   </div>
 
   <!-- DAY 4 HILO -->
   <div class="day">
-    <div class="day-head hilo"><span class="num">DAY 4</span><span class="t">🌋 Hilo · 火山国家公园</span><span class="time">8:00–18:00</span></div>
+    <div class="day-head hilo"><span class="num">DAY 4</span><span class="t">🌋 Hilo · 火山公园 Volcanoes</span><span class="time">8:00–18:00</span></div>
     <div class="day-body">
-      <div class="move">🚗 <b>租车或跟团</b>：想自由就租车（约 $75/天）去 <b>夏威夷火山国家公园</b>（离港约 45min，门票 $30/车）；不想开车有岛上大巴团（约 $120–180/人）。</div>
+      <div class="move">🚗 <b>租车或跟团</b>：想自由就租车（约 $75/天）去 <b>夏威夷火山国家公园 Volcanoes NP</b>（离港约 45min，门票 $30/车）；不想开车有岛上大巴团（约 $120–180/人）。</div>
       <p>活火山地貌、熔岩坑与蒸汽口，再加 Hilo 这边的雨林瀑布，景色和别岛完全不同。</p>
       <div class="routelabel">今日路线（按顺序）</div>
       <div class="spots">
-        <a href="https://www.google.com/search?tbm=isch&q=Hawaii+Volcanoes+National+Park+Kilauea" target="_blank" rel="noopener"><span class="n">①</span>火山国家公园</a><span class="arr">→</span>
-        <a href="https://www.google.com/search?tbm=isch&q=Rainbow+Falls+Hilo" target="_blank" rel="noopener"><span class="n">②</span>彩虹瀑布</a><span class="arr">→</span>
-        <a href="https://www.google.com/search?tbm=isch&q=Akaka+Falls" target="_blank" rel="noopener"><span class="n">③</span>Akaka 瀑布</a>
+        <a href="https://www.google.com/search?tbm=isch&q=Hawaii+Volcanoes+National+Park+Kilauea" target="_blank" rel="noopener"><span class="n">①</span>火山国家公园 <span class="en">Volcanoes National Park</span></a><span class="arr">→</span>
+        <a href="https://www.google.com/search?tbm=isch&q=Rainbow+Falls+Hilo" target="_blank" rel="noopener"><span class="n">②</span>彩虹瀑布 <span class="en">Rainbow Falls</span></a><span class="arr">→</span>
+        <a href="https://www.google.com/search?tbm=isch&q=Akaka+Falls" target="_blank" rel="noopener"><span class="n">③</span>阿卡卡瀑布 <span class="en">Akaka Falls</span></a>
       </div>
-      <div class="eat">🍽 <b>吃</b>：Cafe 100（loco moco 发源地、30 种口味）、Suisan poke、Hilo 农夫市场热带水果。</div>
+      <div class="eat">🍽 <b>吃</b>：Cafe 100（loco moco 发源地、30 种口味）、Suisan poke、Hilo 农夫市场 Farmers Market 热带水果。</div>
       <div class="map" id="m4"></div>
-      <div class="maphint">⚓=Hilo 港 · ①②③=按顺序 · © OpenStreetMap</div>
+      <div class="maphint">⚓=Hilo 港 Harbor · ①②③=按顺序 · © OpenStreetMap</div>
       <span class="daycost">当天预算（2 人）≈ $160（租车+门票+吃）</span>
     </div>
   </div>
@@ -200,64 +202,64 @@
   <div class="day">
     <div class="day-head kona"><span class="num">DAY 5</span><span class="t">☕ Kona · 咖啡 + 浮潜</span><span class="time">7:00–17:30 · 小艇上岸</span></div>
     <div class="day-body">
-      <div class="move">🚗 <b>可不租车</b>：tender 小艇上岸就是 Kailua-Kona 镇，<b>步行</b>逛海滨即可；想下海去 Kahaluu 浮潜（租具约 $15/人），或报半天 <b>咖啡庄园/浮潜团</b>（约 $80–150/人）。</div>
+      <div class="move">🚗 <b>可不租车</b>：tender 小艇上岸就是 Kailua-Kona 镇，<b>步行</b>逛海滨即可；想下海去 Kahaluʻu 浮潜（租具约 $15/人），或报半天 <b>咖啡庄园/浮潜团</b>（约 $80–150/人）。</div>
       <p>当天时间较短，节奏放松：镇上咖啡、海边浮潜看海龟，悠闲半日。</p>
       <div class="routelabel">今日路线（按顺序）</div>
       <div class="spots">
-        <a href="https://www.google.com/search?tbm=isch&q=Kailua+Kona+town+Hawaii" target="_blank" rel="noopener"><span class="n">①</span>Kailua-Kona 镇</a><span class="arr">→</span>
-        <a href="https://www.google.com/search?tbm=isch&q=Kahaluu+Beach+Park+snorkel" target="_blank" rel="noopener"><span class="n">②</span>Kahaluu 浮潜滩</a><span class="arr">→</span>
-        <a href="https://www.google.com/search?tbm=isch&q=Kona+coffee+farm" target="_blank" rel="noopener"><span class="n">③</span>Kona 咖啡庄园</a>
+        <a href="https://www.google.com/search?tbm=isch&q=Kailua+Kona+town+Hawaii" target="_blank" rel="noopener"><span class="n">①</span>凯卢阿-科纳镇 <span class="en">Kailua-Kona</span></a><span class="arr">→</span>
+        <a href="https://www.google.com/search?tbm=isch&q=Kahaluu+Beach+Park+snorkel" target="_blank" rel="noopener"><span class="n">②</span>卡哈鲁乌浮潜滩 <span class="en">Kahaluʻu Beach</span></a><span class="arr">→</span>
+        <a href="https://www.google.com/search?tbm=isch&q=Kona+coffee+farm" target="_blank" rel="noopener"><span class="n">③</span>科纳咖啡庄园 <span class="en">Kona Coffee Farm</span></a>
       </div>
-      <div class="eat">🍽 <b>吃</b>：Da Poke Shack / Umekes 的 poke、正宗 Kona 咖啡、Magics 海边小馆。</div>
+      <div class="eat">🍽 <b>吃</b>：Da Poke Shack / Umekes 的 poke、正宗 Kona 咖啡 Kona Coffee、Magics 海边小馆。</div>
       <div class="map" id="m5"></div>
-      <div class="maphint">⚓=Kona 锚地 · ①②③=按顺序 · © OpenStreetMap</div>
+      <div class="maphint">⚓=Kona 锚地 Anchorage · ①②③=按顺序 · © OpenStreetMap</div>
       <span class="daycost">当天预算（2 人）≈ $120–180（浮潜或咖啡团+吃）</span>
     </div>
   </div>
 
   <!-- DAY 6 KAUAI -->
   <div class="day">
-    <div class="day-head kauai"><span class="num">DAY 6</span><span class="t">🏞 Kauai · Waimea 大峡谷</span><span class="time">8:00 到 · 过夜</span></div>
+    <div class="day-head kauai"><span class="num">DAY 6</span><span class="t">🏞 Kauai · 大峡谷 Waimea</span><span class="time">8:00 到 · 过夜</span></div>
     <div class="day-body">
-      <div class="move">🚗 <b>租车</b>（建议）：约 $80–90/天。今天上 <b>Waimea 大峡谷</b>（「太平洋大峡谷」）+ Napali 海岸观景台，下午 Poipu 海滩看海龟。</div>
+      <div class="move">🚗 <b>租车</b>（建议）：约 $80–90/天。今天上 <b>Waimea Canyon 大峡谷</b>（「太平洋大峡谷」）+ Nāpali 海岸观景台，下午 Poipu 海滩看海龟。</div>
       <p>Kauai 最经典的一天：红色大峡谷 + 翠绿海岸悬崖，景色震撼。</p>
       <div class="routelabel">今日路线（按顺序）</div>
       <div class="spots">
-        <a href="https://www.google.com/search?tbm=isch&q=Waimea+Canyon+Kauai" target="_blank" rel="noopener"><span class="n">①</span>Waimea 大峡谷</a><span class="arr">→</span>
-        <a href="https://www.google.com/search?tbm=isch&q=Kalalau+Lookout+Napali" target="_blank" rel="noopener"><span class="n">②</span>Napali 观景台</a><span class="arr">→</span>
-        <a href="https://www.google.com/search?tbm=isch&q=Poipu+Beach+Kauai" target="_blank" rel="noopener"><span class="n">③</span>Poipu 海滩</a>
+        <a href="https://www.google.com/search?tbm=isch&q=Waimea+Canyon+Kauai" target="_blank" rel="noopener"><span class="n">①</span>怀梅亚大峡谷 <span class="en">Waimea Canyon</span></a><span class="arr">→</span>
+        <a href="https://www.google.com/search?tbm=isch&q=Kalalau+Lookout+Napali" target="_blank" rel="noopener"><span class="n">②</span>纳帕利观景台 <span class="en">Kalalau / Nāpali Lookout</span></a><span class="arr">→</span>
+        <a href="https://www.google.com/search?tbm=isch&q=Poipu+Beach+Kauai" target="_blank" rel="noopener"><span class="n">③</span>波伊普海滩 <span class="en">Poipu Beach</span></a>
       </div>
       <div class="eat">🍽 <b>吃</b>：Fish Express / Pono Market 的 poke、Hamura Saimin 拉面、JoJo's 刨冰。</div>
       <div class="map" id="m6"></div>
-      <div class="maphint">⚓=Nawiliwili 港 · ①②③=按顺序 · © OpenStreetMap</div>
+      <div class="maphint">⚓=Nawiliwili 港 Harbor · ①②③=按顺序 · © OpenStreetMap</div>
       <span class="daycost">当天预算（2 人）≈ $150（租车+吃）</span>
     </div>
   </div>
 
   <!-- DAY 7 KAUAI -->
   <div class="day">
-    <div class="day-head kauai"><span class="num">DAY 7</span><span class="t">🌊 Kauai · 北岸 + Napali</span><span class="time">下午 14:00 离港</span></div>
+    <div class="day-head kauai"><span class="num">DAY 7</span><span class="t">🌊 Kauai · 北岸 + Nāpali</span><span class="time">下午 14:00 离港</span></div>
     <div class="day-body">
-      <div class="move">🚗 <b>续用租车</b>：上午 Wailua 瀑布、往北岸 Hanalei 看田园海湾；中午前还车回船。<b>下午启航时邮轮会沿 Napali 海岸航行</b>，甲板上看千米悬崖，别错过！</div>
-      <p>上半天玩北岸，下午在船上看 Napali 海岸压轴，完美收尾。</p>
+      <div class="move">🚗 <b>续用租车</b>：上午 Wailua 瀑布、往北岸 Hanalei 看田园海湾；中午前还车回船。<b>下午启航时邮轮会沿 Nāpali 海岸航行</b>，甲板上看千米悬崖，别错过！</div>
+      <p>上半天玩北岸，下午在船上看 Nāpali 海岸压轴，完美收尾。</p>
       <div class="routelabel">今日路线（按顺序）</div>
       <div class="spots">
-        <a href="https://www.google.com/search?tbm=isch&q=Wailua+Falls+Kauai" target="_blank" rel="noopener"><span class="n">①</span>Wailua 瀑布</a><span class="arr">→</span>
-        <a href="https://www.google.com/search?tbm=isch&q=Hanalei+Bay+Kauai" target="_blank" rel="noopener"><span class="n">②</span>Hanalei 北岸</a><span class="arr">→</span>
-        <a href="https://www.google.com/search?tbm=isch&q=Na+Pali+Coast+from+ship" target="_blank" rel="noopener"><span class="n">③</span>Napali 海岸（船上看）</a>
+        <a href="https://www.google.com/search?tbm=isch&q=Wailua+Falls+Kauai" target="_blank" rel="noopener"><span class="n">①</span>瓦伊卢瀑布 <span class="en">Wailua Falls</span></a><span class="arr">→</span>
+        <a href="https://www.google.com/search?tbm=isch&q=Hanalei+Bay+Kauai" target="_blank" rel="noopener"><span class="n">②</span>哈纳莱伊湾 <span class="en">Hanalei Bay</span></a><span class="arr">→</span>
+        <a href="https://www.google.com/search?tbm=isch&q=Na+Pali+Coast+from+ship" target="_blank" rel="noopener"><span class="n">③</span>纳帕利海岸 <span class="en">Nā Pali Coast</span></a>
       </div>
       <div class="eat">🍽 <b>吃</b>：北岸 Hanalei 的 fish taco、果汁碗 açaí bowl、上船前带份 poke 当晚餐。</div>
       <div class="map" id="m7"></div>
-      <div class="maphint">⚓=Nawiliwili 港 · ①②③=按顺序 · © OpenStreetMap</div>
+      <div class="maphint">⚓=Nawiliwili 港 Harbor · ①②③=按顺序 · © OpenStreetMap</div>
       <span class="daycost">当天预算（2 人）≈ $150（半天租车+吃）</span>
     </div>
   </div>
 
   <!-- DAY 8 RETURN -->
   <div class="day">
-    <div class="day-head oahu"><span class="num">DAY 8</span><span class="t">🌺 檀香山 · 下船</span><span class="time">早上 7:00 到 · 下船</span></div>
+    <div class="day-head oahu"><span class="num">DAY 8</span><span class="t">🌺 檀香山 Honolulu · 下船</span><span class="time">早上 7:00 到 · 下船</span></div>
     <div class="day-body">
-      <p>早上回到檀香山下船。可<b>多留 1 天</b>补玩 Oahu（珍珠港 / 钻石头山 / 北岸），或直接飞回多伦多。机场离港口约 20min。</p>
+      <p>早上回到檀香山下船。可<b>多留 1 天</b>补玩 Oahu（珍珠港 Pearl Harbor / 钻石头山 Diamond Head / 北岸 North Shore），或直接飞回多伦多。机场离港口约 20min。</p>
       <div class="eat">🍽 <b>临走再吃</b>：Leonard's malasada 带上飞机、机场前来份 Spam 饭团 musubi。</div>
       <span class="daycost">当天预算（2 人）≈ $80–250（看是否多留 1 天）</span>
     </div>
@@ -289,13 +291,13 @@
 <script src="https://cdn.bootcdn.net/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
 <script>
   var MAPS = [
-    { el:'m1', port:[21.307,-157.866,'檀香山港'], stops:[['威基基',21.276,-157.827],['珍珠港',21.365,-157.950],['钻石头山',21.262,-157.805],['北岸',21.665,-158.06]] },
-    { el:'m2', port:[20.895,-156.474,'Kahului 港'], stops:[['Twin Falls',20.913,-156.205],['Wailua 瀑布',20.69,-156.04],['Hana',20.758,-156.005]] },
-    { el:'m3', port:[20.895,-156.474,'Kahului 港'], stops:[['Haleakala',20.710,-156.253],['Iao 山谷',20.881,-156.546],['Wailea 海滩',20.690,-156.443]] },
-    { el:'m4', port:[19.730,-155.057,'Hilo 港'], stops:[['火山公园',19.430,-155.260],['彩虹瀑布',19.720,-155.100],['Akaka 瀑布',19.853,-155.152]] },
-    { el:'m5', port:[19.640,-155.996,'Kona 锚地'], stops:[['Kailua-Kona',19.639,-155.997],['Kahaluu 浮潜',19.578,-155.967],['咖啡庄园',19.520,-155.920]] },
-    { el:'m6', port:[21.954,-159.356,'Nawiliwili 港'], stops:[['Waimea 峡谷',22.070,-159.660],['Napali 观景台',22.155,-159.625],['Poipu 海滩',21.874,-159.456]] },
-    { el:'m7', port:[21.954,-159.356,'Nawiliwili 港'], stops:[['Wailua 瀑布',22.037,-159.378],['Hanalei',22.205,-159.499],['Napali 海岸',22.16,-159.66]] }
+    { el:'m1', port:[21.307,-157.866,'檀香山港 Honolulu Harbor'], stops:[['威基基 Waikiki Beach',21.276,-157.827],['珍珠港 Pearl Harbor',21.365,-157.950],['钻石头山 Diamond Head',21.262,-157.805],['北岸 North Shore',21.665,-158.06]] },
+    { el:'m2', port:[20.895,-156.474,'Kahului 港 Harbor'], stops:[['双子瀑布 Twin Falls',20.913,-156.205],['瓦伊卢瀑布 Wailua Falls',20.69,-156.04],['哈纳 Hana',20.758,-156.005]] },
+    { el:'m3', port:[20.895,-156.474,'Kahului 港 Harbor'], stops:[['哈雷阿卡拉 Haleakalā',20.710,-156.253],['伊亚奥山谷 ʻĪao Valley',20.881,-156.546],['瓦雷亚海滩 Wailea Beach',20.690,-156.443]] },
+    { el:'m4', port:[19.730,-155.057,'Hilo 港 Harbor'], stops:[['火山公园 Volcanoes NP',19.430,-155.260],['彩虹瀑布 Rainbow Falls',19.720,-155.100],['阿卡卡瀑布 Akaka Falls',19.853,-155.152]] },
+    { el:'m5', port:[19.640,-155.996,'Kona 锚地 Anchorage'], stops:[['凯卢阿-科纳 Kailua-Kona',19.639,-155.997],['卡哈鲁乌浮潜 Kahaluʻu Beach',19.578,-155.967],['咖啡庄园 Kona Coffee',19.520,-155.920]] },
+    { el:'m6', port:[21.954,-159.356,'Nawiliwili 港 Harbor'], stops:[['怀梅亚大峡谷 Waimea Canyon',22.070,-159.660],['纳帕利观景台 Nāpali Lookout',22.155,-159.625],['波伊普海滩 Poipu Beach',21.874,-159.456]] },
+    { el:'m7', port:[21.954,-159.356,'Nawiliwili 港 Harbor'], stops:[['瓦伊卢瀑布 Wailua Falls',22.037,-159.378],['哈纳莱伊 Hanalei',22.205,-159.499],['纳帕利海岸 Nā Pali Coast',22.16,-159.66]] }
   ];
   function numIcon(n){return L.divIcon({className:'',iconSize:[26,26],iconAnchor:[13,13],
     html:'<div style="background:#1E6F9F;color:#fff;width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.45)">'+n+'</div>'});}
